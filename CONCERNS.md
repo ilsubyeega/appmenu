@@ -1,0 +1,2 @@
+- is wayland window or surface id same as xwindow id
+- zbus bidirection trait impl?
