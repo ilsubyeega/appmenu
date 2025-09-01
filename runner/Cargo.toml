@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 appmenu = { path = "../lib" }
+tokio = { version = "1.47.1", features = ["full"] }
+zbus = "5.10.0"

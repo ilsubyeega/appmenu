@@ -1,2 +1,2 @@
-//pub mod dbusmenu;
-//pub mod registrar;
+pub mod dbusmenu;
+pub mod registrar;
